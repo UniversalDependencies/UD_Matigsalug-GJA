@@ -1,6 +1,6 @@
 # Summary
 
-UD_Matigsalug-GJA is a collection of annotated Matigsalug sentences from Wang and et al reference grammar of this language. It is currently under development and will be expanded with more sentences taken from elicitations and fieldwork.
+UD_Matigsalug-GJA is a collection of annotated Matigsalug sentences from Wang and et al's (2006) Matigsalug reference grammar. It is currently under development and will be expanded with more sentences taken from elicitations and fieldwork.
 
 
 # Introduction
