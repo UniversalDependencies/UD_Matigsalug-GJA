@@ -1,10 +1,10 @@
 # Summary
 
-UD_Matigsalug-GJA is a collection of annotated Matigsalug sentences. It is currently under development.
+UD_Matigsalug-GJA is a collection of annotated Matigsalug sentences from Wang and et al reference grammar of this language. It is currently under development and will be expanded with more sentences taken from elicitations and fieldwork.
 
 
 # Introduction
-Annotation is done manually by Glyd Jun Arañes.
+Annotation is done manually by Glyd Jun Arañes. This treebank is also part of Glyd's research under the Doctorate Programme in Humanities (General Linguistics) at the University of Helsinki.
 
 
 
