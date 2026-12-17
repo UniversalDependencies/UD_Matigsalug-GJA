@@ -4,7 +4,7 @@ UD_Matigsalug-GJA is a collection of annotated Matigsalug sentences from Wang an
 
 
 # Introduction
-Annotation is done manually by Glyd Jun Arañes. This treebank is also part of Glyd's research under the Doctorate Programme in Humanities (General Linguistics) at the University of Helsinki.
+Annotation is done manually by Glyd Jun Arañes. This treebank is also part of Glyd's research under the Doctorate Programme in the Humanities (General Linguistics) at the University of Helsinki.
 
 
 
